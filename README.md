@@ -18,6 +18,7 @@ hd-demos-assets/
 ## Azure Blob Storage
 
 All assets are uploaded to Azure Blob Storage:
+
 - **Account**: `hddemoassets`
 - **Container**: `assets`
 - **Public Access**: Read-only blob access
@@ -25,12 +26,14 @@ All assets are uploaded to Azure Blob Storage:
 ## Usage
 
 ### Disney Assets
+
 ```
 https://hddemoassets.blob.core.windows.net/assets/disney/characters/<filename>
 https://hddemoassets.blob.core.windows.net/assets/disney/movies/<filename>
 ```
 
 ### Sierra Assets
+
 ```
 https://hddemoassets.blob.core.windows.net/assets/sierra/games/<path>/<filename>
 ```

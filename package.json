@@ -1,0 +1,15 @@
+{
+  "name": "hd-demos-assets",
+  "version": "1.0.0",
+  "description": "Static asset server for HD Demos - serves images for Disney, Sierra, and Portfolio projects",
+  "main": "index.js",
+  "scripts": {
+    "serve": "http-server . -p 5001 --cors -c-1 --gzip"
+  },
+  "keywords": ["assets", "static-server", "images"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
